@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91打字_在线打字练习与速度测试_zxxxx平台评测推荐</title>
+<meta name="description" content="91打字是面向中文用户的在线打字练习平台，提供速度测试、字符训练与排行榜打卡，zxxxx社区持续更新练习题库与打字技巧评测，帮助新手与专业录入员稳定提升中文输入效率。">
+<meta name="keywords" content="91打字,zxxxx,在线打字练习,打字速度测试,中文输入法,五笔打字,拼音打字">
+<link rel="canonical" href="https://www.example-91dazi.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="91打字_在线打字练习与速度测试_zxxxx平台评测推荐">
+<meta property="og:description" content="91打字在线打字练习与速度测试平台，zxxxx社区题库、排行榜与技巧评测，全面提升中文输入速度。">
+<meta name="theme-color" content="#123b5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91打字",
+  "alternateName": "91打字 zxxxx",
+  "url": "https://www.example-91dazi.com/",
+  "description": "91打字是在线中文打字练习与速度测试平台，zxxxx社区持续提供题库、评测与打卡活动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91打字",
+    "url": "https://www.example-91dazi.com/",
+    "slogan": "让每一次敲击都更有章法"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12608a;
+  --brand-deep:#0d3f5e;
+  --brand-soft:#e6f2f8;
+  --accent:#f47b20;
+  --accent-soft:#fff1e4;
+  --ink:#1c2833;
+  --ink-2:#42576b;
+  --line:#d5e2ea;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(13,63,94,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55rem + .45vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:clamp(1.15rem,1rem + .8vw,1.5rem);
+  font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  width:min(210px,42vw);padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(18,96,138,.15);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.48rem .85rem;font-size:.92rem;cursor:pointer;font-weight:600;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep);}
+
+@media (max-width:1024px){
+  .main-nav ul{flex-wrap:wrap;justify-content:flex-end;}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    order:3;width:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:460px;}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .8rem;}
+  .main-nav a{padding:.65rem .8rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .search-box{order:4;width:100%;padding-bottom:.7rem;}
+  .search-box input{width:100%;flex:1;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(244,123,32,.22),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(18,96,138,.3),transparent 46%),
+    linear-gradient(150deg,#0d3f5e 0%,#12608a 56%,#1b7ba8 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,1.1rem + 2.4vw,2.7rem);
+  line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9b3;}
+.hero p.lead{color:#dceaf3;margin:0 0 1.4rem;max-width:44rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(244,123,32,.32);}
+.btn-primary:hover{background:#e06910;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(1rem,2.4vw,2rem);flex-wrap:wrap;margin-top:.6rem;}
+.hero-stats div strong{display:block;font-size:clamp(1.25rem,.9rem + 1vw,1.7rem);color:#ffd9b3;line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:#c3dbe8;}
+.hero-figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(4,26,40,.4);border:1px solid rgba(255,255,255,.2);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{padding:.7rem .9rem;background:rgba(6,32,49,.78);font-size:.85rem;color:#c8deeb;border-top:1px solid rgba(255,255,255,.14);}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{margin-bottom:1.6rem;max-width:52rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,1rem + 1.1vw,1.95rem);margin:0 0 .5rem;color:var(--brand-deep);line-height:1.35;
+}
+.sec-head p{margin:0;color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.22rem .7rem;border-radius:99px;margin-bottom:.6rem;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2vw,1.6rem);}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,63,94,.14);border-color:#b9d5e4;}
+.card h3{margin:0 0 .55rem;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:.2rem 0 .7rem;color:var(--ink-2);font-size:.95rem;}
+.card .tag{
+  display:inline-block;font-size:.76rem;color:var(--brand);background:var(--brand-soft);
+  padding:.18rem .6rem;border-radius:99px;font-weight:700;margin-bottom:.5rem;
+}
+.card .meta{font-size:.82rem;color:#7b8fa0;border-top:1px dashed var(--line);padding-top:.55rem;margin-top:.6rem;display:flex;justify-content:space-between;gap:.5rem;}
+.card-img{border-radius:10px;overflow:hidden;margin-bottom:.9rem;background:var(--brand-soft);}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-img img{transform:scale(1.05);}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:99px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 4px 12px rgba(18,96,138,.24);}
+.filter-status{font-size:.86rem;color:#7b8fa0;margin-left:auto;}
+.hide{display:none !important;}
+
+/* Progress panel */
+.panel{
+  background:linear-gradient(140deg,#0d3f5e,#12608a);color:#fff;border-radius:18px;
+  padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);
+  box-shadow:0 16px 36px rgba(13,63,94,.22);
+}
+.panel h3{margin:0 0 .6rem;font-size:1.25rem;color:#fff;}
+.panel p{color:#cfe3ee;margin:.3rem 0 1rem;font-size:.95rem;}
+.bar-list{list-style:none;padding:0;margin:0;}
+.bar-list li{margin-bottom:.85rem;}
+.bar-list .row{display:flex;justify-content:space-between;font-size:.88rem;margin-bottom:.28rem;color:#e2eff7;}
+.bar{height:9px;background:rgba(255,255,255,.16);border-radius:99px;overflow:hidden;}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#f47b20,#ffb066);width:0;transition:width 1.2s ease;}
+.panel-figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.22);}
+.panel-figure img{aspect-ratio:4/3;object-fit:cover;}
+@media (max-width:820px){.panel{grid-template-columns:1fr;}}
+
+/* Reviews */
+.review-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+@media (max-width:760px){.review-list{grid-template-columns:1fr;}}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem;}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.92rem;flex:0 0 auto;}
+.who strong{display:block;font-size:.95rem;}
+.who span{font-size:.8rem;color:#7b8fa0;}
+.review p{margin:.2rem 0 .8rem;font-size:.94rem;color:var(--ink-2);}
+.review-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.32rem .8rem;font-size:.83rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c85f08;}
+.mini-btn.faved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .ico{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+
+/* Contact / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#e6f2f8,#fff1e4);border-radius:18px;
+  border:1px solid var(--line);padding:clamp(1.5rem,3.4vw,2.4rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.2rem,1rem+ .8vw,1.6rem);color:var(--brand-deep);}
+.cta-band p{margin:0;color:var(--ink-2);}
+@media (max-width:700px){.cta-band{grid-template-columns:1fr;}}
+
+/* Footer */
+.site-footer{background:#0b2e46;color:#b9d3e2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.03em;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#b9d3e2;}
+.site-footer a:hover{color:#ffb066;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fb0c4;
+}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(13,63,94,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0d3f5e;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91打字 首页"><span class="dot" aria-hidden="true"></span>91打字</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#practice" data-nav>练习体系</a></li>
+        <li><a href="#courses" data-nav>题库课程</a></li>
+        <li><a href="#speedtest" data-nav>速度测试</a></li>
+        <li><a href="#reviews" data-nav>用户口碑</a></li>
+        <li><a href="#news" data-nav>zxxxx资讯</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <label for="siteSearch" style="position:absolute;left:-9999px;">搜索内容</label>
+      <input type="search" id="siteSearch" name="q" placeholder="搜索课程或资讯">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>91打字：把<em>中文输入速度</em>练成稳定职业能力的在线平台</h1>
+        <p class="lead">91打字专注中文打字训练与速度测试，覆盖拼音、双拼、五笔与形码方案。zxxxx社区每周更新题库、榜单与训练建议，从新手入门到专业录入岗考核，都能在同一套流程里完成练习、测评与复盘。平台提供分段计时、错误率统计与指法诊断，帮助每一次敲击都有可量化的改进方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#practice">查看练习体系</a>
+          <a class="btn btn-ghost" href="#speedtest">了解速度测试</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,400+</strong><span>公开练习题库条目</span></div>
+          <div><strong>98.2%</strong><span>练习后错误率下降比例</span></div>
+          <div><strong>36万</strong><span>累计参与速度测试人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=1000&q=70" alt="91打字用户在键盘上进行中文打字速度测试的训练场景" loading="eager" width="1000" height="750">
+        <figcaption>91打字速度测试页支持实时指速、错误率与段落重练</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="practice">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">练习体系</span>
+        <h2>四个阶段的训练路径，让91打字练习不再盲目刷题</h2>
+        <p>很多人练中文打字，问题并不在速度本身，而在于指法习惯、键盘记忆与注意力分配没有形成稳定结构。91打字把训练拆成四个阶段，每一阶段都有明确的达标线与复盘方式，配合zxxxx社区的经验分享，练习时就知道下一步该补什么。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">阶段一</span>
+          <h3>指法与键位熟悉</h3>
+          <p>从基准键位出发，用短句练习建立手指分工，避免长期依赖单指或视线寻找键位。91打字提供分指练习模式，错误位置会在热力图中标出，便于当天修正。</p>
+          <div class="meta"><span>建议周期 7 天</span><span>目标 40 字/分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">阶段二</span>
+          <h3>高频词与词组联想</h3>
+          <p>中文输入的真正效率来自词组而非单字。平台把新闻、公文、客服话术等高频语料切成词组库，练习时优先命中常用组合，形成条件反射式输入节奏。</p>
+          <div class="meta"><span>建议周期 14 天</span><span>目标 65 字/分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">阶段三</span>
+          <h3>整段录入与回改控制</h3>
+          <p>长文本录入难点是节奏与回改成本。91打字提供整段计时与错误回溯，训练学习者克制频繁回改，把注意力放在连续输出，速度提升往往更明显。</p>
+          <div class="meta"><span>建议周期 21 天</span><span>目标 90 字/分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">阶段四</span>
+          <h3>职业场景化测评</h3>
+          <p>面向文员、客服、速录辅助、字幕整理等岗位场景，提供考核式测评卷。测试结束后给出速度、准确率与波动曲线，zxxxx社区也会同步岗位达标参考。</p>
+          <div class="meta"><span>建议周期 30 天</span><span>目标 120 字/分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>每日十五分钟训练法</h3>
+          <p>把训练切成“5 分钟热身、7 分钟主练、3 分钟复盘”的节奏，比一次练一个小时更稳定。91打字会记录连续打卡天数与速度变化曲线，让坚持更有成就感。</p>
+          <div class="meta"><span>适合上班族</span><span>碎片时间可用</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">方案</span>
+          <h3>输入法方案对照选择</h3>
+          <p>拼音上手快、双拼重码低、五笔形码准确度高。平台提供三种方案的同题对照数据，帮学习者判断是否值得切换方案，而不是一味跟风换输入法。</p>
+          <div class="meta"><span>三种方案</span><span>同题对比数据</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="speedtest">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">速度测试</span>
+        <h2>91打字速度测试：用同一把尺子衡量每一次进步</h2>
+        <p>不同网站的打字速度测试常常口径不一，是否计入标点、是否允许回改、计时如何起止，都会让数字失真。91打字统一测评规范，并公开计算方式，搭配分段成绩对比，方便学习者判断真实水平。</p>
+      </div>
+      <div class="panel">
+        <div>
+          <h3>本季度题型难度分布</h3>
+          <p>数据来自91打字在线课程与速度测试的公开统计，反映学习者在不同题型上的通过情况，可作为选择练习顺序的依据。</p>
+          <ul class="bar-list" aria-label="题型通过率统计">
+            <li>
+              <div class="row"><span>基础短句与标点</span><span>96%</span></div>
+              <div class="bar"><i data-width="96"></i></div>
+            </li>
+            <li>
+              <div class="row"><span>新闻资讯长段</span><span>88%</span></div>
+              <div class="bar"><i data-width="88"></i></div>
+            </li>
+            <li>
+              <div class="row"><span>数字与英文混排</span><span>76%</span></div>
+              <div class="bar"><i data-width="76"></i></div>
+            </li>
+            <li>
+              <div class="row"><span>标点密集公文</span><span>69%</span></div>
+              <div class="bar"><i data-width="69"></i></div>
+            </li>
+            <li>
+              <div class="row"><span>高强度限时挑战</span><span>61%</span></div>
+              <div class="bar"><i data-width="61"></i></div>
+            </li>
+          </ul>
+        </div>
+        <figure class="panel-figure">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=900&q=70" alt="在笔记本电脑上完成91打字在线打字速度测试与数据统计界面" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>测评口径说明</h3>
+          <p>速度以每分钟正确字数计算，错误字符不计入；默认允许一次回改，超过阈值后回改将延长有效计时。所有测试卷都会标注题型、字数和难度等级，方便横向比较。</p>
+        </article>
+        <article class="card">
+          <h3>复盘与错因归类</h3>
+          <p>测试结束后，91打字会把失误归为键位陌生、词组判断失误、标点切换与注意力疲劳四类，并给出对应训练入口。zxxxx社区还提供每周错因榜单，帮助学习者找到共性问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">题库与课程</span>
+        <h2>按用途筛选的91打字课程与练习题库</h2>
+        <p>题库按用途与难度分类，既可专项突破，也可组合成完整训练周期。使用下方标签筛选，可以快速定位适合当前阶段的练习内容，筛选结果会即时更新。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="题库标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="入门">入门基础</button>
+        <button class="chip" data-filter="职场">职场应用</button>
+        <button class="chip" data-filter="考试">测评备考</button>
+        <button class="chip" data-filter="提速">速度突破</button>
+        <span class="filter-status" id="filterStatus" aria-live="polite">共 6 项内容</span>
+      </div>
+      <div class="grid-3" id="courseGrid">
+        <article class="card" data-cat="入门">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=70" alt="91打字入门课程中的键盘指法基础训练界面" loading="lazy" width="600" height="375"></div>
+          <span class="tag">入门基础</span>
+          <h3>指法零基础七日营</h3>
+          <p>从基准键到全键盘覆盖，每天十五分钟，拆解手指分工与字符回溯方法，适合第一次系统练习中文打字的学习者。</p>
+          <div class="meta"><span>12 节课</span><span>推荐初学者</span></div>
+        </article>
+        <article class="card" data-cat="职场">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=70" alt="职场办公场景下的91打字资料整理与文稿录入练习" loading="lazy" width="600" height="375"></div>
+          <span class="tag">职场应用</span>
+          <h3>办公文稿录入实战</h3>
+          <p>以会议纪要、合同条款和常见公文为语料，训练长文本连续输出能力，并针对标点密集段落安排专项复练。</p>
+          <div class="meta"><span>18 节课</span><span>办公人群</span></div>
+        </article>
+        <article class="card" data-cat="考试">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=70" alt="91打字测评备考课程中的速度测试与成绩分析页面" loading="lazy" width="600" height="375"></div>
+          <span class="tag">测评备考</span>
+          <h3>录入岗考核模拟卷</h3>
+          <p>还原真实考核节奏，含限时、计分与达标线设置，适合准备文员、数据录入等岗位技能测试的人群。</p>
+          <div class="meta"><span>10 套试卷</span><span>限时测评</span></div>
+        </article>
+        <article class="card" data-cat="提速">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=70" alt="91打字速度突破训练中使用词组库提升中文输入效率的场景" loading="lazy" width="600" height="375"></div>
+          <span class="tag">速度突破</span>
+          <h3>词组反射提速专项</h3>
+          <p>通过高频词组库与影子跟打训练，压缩思考停顿，让输入从逐字识别过渡到整块输出，适合突破瓶颈期。</p>
+          <div class="meta"><span>15 节课</span><span>进阶人群</span></div>
+        </article>
+        <article class="card" data-cat="入门">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="91打字双拼与五笔方案对比课程的学习资料展示" loading="lazy" width="600" height="375"></div>
+          <span class="tag">入门基础</span>
+          <h3>双拼与五笔选型指南</h3>
+          <p>比较方案学习成本、重码表现与长期上限，结合同题实测数据，帮助学习者做出更理性、可持续的选择。</p>
+          <div class="meta"><span>8 节课</span><span>方案对比</span></div>
+        </article>
+        <article class="card" data-cat="考试">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=70" alt="91打字模拟测评中的限时训练与成绩曲线记录" loading="lazy" width="600" height="375"></div>
+          <span class="tag">测评备考</span>
+          <h3>限时挑战与成绩复盘</h3>
+          <p>围绕三分钟、五分钟与十分钟三档时长设计挑战任务，记录速度波动与错误集中点，形成可追踪的训练档案。</p>
+          <div class="meta"><span>9 套任务</span><span>数据复盘</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">用户口碑</span>
+        <h2>来自91打字学习者的真实反馈与训练心得</h2>
+        <p>以下内容整理自zxxxx社区的学习者分享，聚焦练习方法、工具体验与阶段目标，可作为制定训练计划的参考资料。点击“赞”和“收藏”可以记录你的选择。</p>
+      </div>
+      <div class="review-list" id="reviewList">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈默</strong><span>客服岗位 · 练习 46 天</span></div>
+          </div>
+          <p>以前接单回复全靠复制粘贴，练了91打字的高频话术词组后，简单回复能直接打出来。速度测试从 52 字提升到 83 字，最明显的变化是回改次数少了一半。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-count="128">👍 赞 <span>128</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.example-91dazi.com/#reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林亦然</strong><span>在校学生 · 练习 21 天</span></div>
+          </div>
+          <p>选择双拼是看了平台的同题对比数据，学习成本比想象中低。每天用碎片时间完成三个小任务，成绩曲线一直往上走，打字练习终于不像罚写了。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-count="96">👍 赞 <span>96</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.example-91dazi.com/#reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周疏桐</strong><span>档案录入 · 练习 90 天</span></div>
+          </div>
+          <p>最有用的是错因归类。原来我总以为是自己手慢，统计后发现是数字与标点切换拖累节奏。专门练了两周混合段落，整段录入时明显更流畅了。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-count="174">👍 赞 <span>174</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.example-91dazi.com/#reviews">复制链接</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div><strong>许知远</strong><span>自由撰稿人 · 练习 33 天</span></div>
+          </div>
+          <p>打字练习写作两件事被91打字打通了，题库里的新闻长段和我想练的语感很接近。速度测试的限时模式让我学会在不回改的情况下保持思路。</p>
+          <div class="review-actions">
+            <button class="mini-btn like-btn" data-count="87">👍 赞 <span>87</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn copy-btn" data-copy="https://www.example-91dazi.com/#reviews">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">zxxxx资讯</span>
+        <h2>zxxxx社区动态与打字训练趋势观察</h2>
+        <p>zxxxx作为91打字的练习者社区，持续汇总训练经验、题库更迭与行业输入效率变化，为制定长期训练计划提供参考。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">社区动态</span>
+          <h3>zxxxx冬季打卡营启动</h3>
+          <p>本期打卡营为期四周，按基础、提速与考核三条路线分组，每周发布一次阶段成绩。完成全部任务的学习者可获得专项练习包与复盘报告。</p>
+          <div class="meta"><span>2026 年 12 月</span><span>报名中</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">方法观察</span>
+          <h3>长文本输入为何更考验节奏</h3>
+          <p>社区讨论热度最高的话题是整段录入时的回改冲动。多数学习者反馈，减少中途回改能让速度曲线更平稳，错误反而更容易在复盘阶段被修掉。</p>
+          <div class="meta"><span>训练方法</span><span>经验汇总</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">题库更迭</span>
+          <h3>新增公文与数字混排题型</h3>
+          <p>针对文秘、财务与数据录入场景，题库新增公文条款与数字混排两类题型，并同步补充了限时挑战卷，提升测试与真实工作场景的贴近程度。</p>
+          <div class="meta"><span>题库更新</span><span>新增 120 条</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于91打字练习与速度测试的常见疑问</h2>
+        <p>以下问题来自新学习者咨询的高频内容，点击标题即可展开查看完整回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91打字的速度测试结果准不准？ <span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>91打字采用统一的计分口径：速度按每分钟正确字数计算，错误字符不计入有效速度，标点与英文数字按全角半角规则处理。测试结束后还会展示回改次数与错误分布，方便判断成绩是否稳定，而不是只看一个孤立数字。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拼音、双拼和五笔应该怎么选？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>拼音优势是上手快，适合需要长期用输入法写作、对方案兼容性要求高的人；双拼用较少按键换取效率，重码较低；五笔形码准确度高，对陌生词处理更稳。建议先看91打字提供的同题对比数据，再结合自己每天可投入的练习时间决定，不必盲目切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天练习多久比较合适？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数学习者以每天十五到二十分钟为宜，采用“短时间高频次”的节奏更容易形成稳定习惯。练习时建议先做短句热身，再进行长段主练，最后用三分钟复盘错因。91打字的打卡记录可以帮助你观察连续训练与速度变化的对应关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">zxxxx社区的内容与练习平台是什么关系？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>zxxxx是练习者交流与经验沉淀的社区，提供打卡营、方法讨论与题库更新说明；91打字则承担训练、测评与数据记录功能。两者结合使用，可以在练习之余对照他人的复盘思路，调整自己的训练重点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">练习到一定阶段后速度停滞怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>速度瓶颈通常来自三个方面：词组判断变慢、回改过于频繁、注意力疲劳。建议先看错误分布，判断属于哪一类，再选择对应专项练习；同时把单次练习时长缩短、频次提高，往往比长时间硬练更容易突破。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从今天的一次十五分钟开始练习</h2>
+          <p>在91打字的练习页选择一段适合当前阶段的文本，完成一次速度测试，把成绩记下来。之后每周对照一次曲线，进步会更清楚。</p>
+        </div>
+        <a class="btn btn-primary" href="#practice">开始训练</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>91打字</h4>
+        <p style="font-size:.9rem;margin:0;">在线中文打字练习与速度测试平台，提供分阶段训练体系、题库课程与复盘数据，帮助学习者稳定提升中文输入效率。</p>
+      </div>
+      <div>
+        <h4>练习入口</h4>
+        <ul>
+          <li><a href="#practice">练习体系</a></li>
+          <li><a href="#speedtest">速度测试</a></li>
+          <li><a href="#courses">题库课程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区内容</h4>
+        <ul>
+          <li><a href="#reviews">学习者反馈</a></li>
+          <li><a href="#news">zxxxx资讯</a></li>
+          <li><a href="#courses">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#top">平台介绍</a></li>
+          <li><a href="#speedtest">测评口径</a></li>
+          <li><a href="#faq">训练建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91打字 · 中文打字练习与速度测试</span>
+      <span>内容整理自 zxxxx 社区公开分享</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.matches('a') && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  var courseGrid = document.getElementById('courseGrid');
+  var cards = Array.prototype.slice.call(courseGrid.querySelectorAll('.card'));
+  var activeFilter = 'all';
+  var filterStatus = document.getElementById('filterStatus');
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    filterStatus.textContent = '共 ' + visible + ' 项内容';
+  }
+
+  document.getElementById('filterBar').addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    document.querySelectorAll('#filterBar .chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeFilter = btn.getAttribute('data-filter');
+    applyFilters();
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    applyFilters();
+    document.getElementById('courses').scrollIntoView({behavior:'smooth'});
+    showToast(kw ? ('已筛选包含“' + kw + '”的内容') : '已恢复全部题库内容');
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 180);
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('reviewList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var span = likeBtn.querySelector('span');
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = copyBtn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 进度条动画 */
+  var bars = document.querySelectorAll('.bar i');
+  function animateBars(){
+    bars.forEach(function(b){
+      b.style.width = b.getAttribute('data-width') + '%';
+    });
+  }
+  var speedSection = document.getElementById('speedtest');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateBars(); io.disconnect(); }
+      });
+    }, {threshold:.3});
+    io.observe(speedSection);
+  } else {
+    animateBars();
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ spy.observe(s); });
+})();
+</script>
+</body>
+</html>
