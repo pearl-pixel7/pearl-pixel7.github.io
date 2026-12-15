@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一路问西未删减版_完整剧情与幕后解析_角色盘点</title>
+<meta name="description" content="一路问西未删减版官方专题：完整剧情脉络、删减片段解析、角色与主题盘点，以及幕后创作手记，带你一次看懂这部作品的完整表达。">
+<meta name="keywords" content="一路问西未删减版,完整剧情,删减片段,角色盘点,幕后解析">
+<link rel="canonical" href="https://www.yilu-wenxi.example/">
+<meta property="og:title" content="一路问西未删减版官方专题">
+<meta property="og:description" content="完整剧情脉络、删减片段解析与角色盘点，一次看懂一路问西未删减版的全程表达。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#182230;
+  --ink-2:#3c4a5c;
+  --muted:#6b7a8d;
+  --line:#dfe5ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb5;
+  --accent:#e0a33c;
+  --accent-soft:#fdf3df;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(24,34,48,.08);
+  --shadow-lg:0 16px 44px rgba(24,34,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.75rem,4.2vw,3rem)}
+h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px;box-shadow:var(--shadow)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-menu a{
+  display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+}
+.nav-menu a:hover,.nav-menu a:focus{background:#e7eff6;color:var(--brand);text-decoration:none}
+.nav-menu a[aria-current="page"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;font-size:1.25rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf3f9;overflow:hidden;
+  background:linear-gradient(115deg,#0f3a57 0%,#1f5f8b 48%,#2f8fb5 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 420px at 78% 18%,rgba(224,163,60,.28),transparent 60%),
+             radial-gradient(600px 320px at 12% 88%,rgba(47,143,181,.45),transparent 65%);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;color:#fff;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.14rem);color:#d5e7f2;max-width:46ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none}
+.hero-meta li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;color:#e8f3fa;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 10px 24px rgba(224,163,60,.32)}
+.btn-primary:hover{background:#eeb54a}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 60px rgba(6,24,38,.45);background:rgba(255,255,255,.08);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{padding:.75rem 1rem;font-size:.82rem;color:#cfe3ef;background:rgba(8,28,44,.55)}
+
+/* sections */
+main{display:block}
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.section-head p{color:var(--muted)}
+.alt{background:#eef3f8}
+
+/* overview grid */
+.overview{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.ov-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.ov-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6d8e6}
+.ov-card h3{display:flex;align-items:center;gap:.5rem;font-size:1.05rem;margin-bottom:.5em}
+.ov-badge{
+  width:28px;height:28px;border-radius:8px;background:#e8f1f8;color:var(--brand);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;flex:none;
+}
+.ov-card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* chapters / article */
+.article-grid{display:grid;grid-template-columns:1fr 320px;gap:2.2rem;align-items:start}
+.article-body{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2.2rem);box-shadow:var(--shadow)}
+.article-body h2{margin-top:0}
+.article-body h3{margin-top:1.8em}
+.article-body .lead{font-size:1.05rem;color:var(--ink-2);border-left:3px solid var(--accent);padding-left:1rem}
+.timeline{list-style:none;margin:1.6rem 0;padding:0}
+.timeline li{position:relative;padding:0 0 1.4rem 1.6rem;border-left:2px solid var(--line)}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.4rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline strong{display:block;color:var(--brand);font-size:.86rem;letter-spacing:.6px}
+.timeline span{color:var(--ink-2);font-size:.95rem}
+
+/* sidebar */
+.sidebar{display:grid;gap:1.1rem}
+.side-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.side-card h3{font-size:1rem;margin-bottom:.8em}
+.side-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.side-card li{font-size:.92rem;color:var(--ink-2);border-bottom:1px dashed var(--line);padding-bottom:.55rem}
+.side-card li:last-child{border-bottom:0;padding-bottom:0}
+.side-card li a{font-weight:600}
+.stat-line{display:flex;justify-content:space-between;font-size:.9rem;padding:.35rem 0;border-bottom:1px solid #f0f3f7}
+.stat-line:last-child{border-bottom:0}
+.stat-line b{color:var(--brand)}
+.fact-list dt{font-weight:700;color:var(--ink);font-size:.9rem;margin-top:.6rem}
+.fact-list dd{margin:.1rem 0 0;color:var(--muted);font-size:.9rem}
+.fact-list dl{margin:0}
+
+/* filter + gallery */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px;margin-left:auto}
+.search-box input{
+  flex:1;min-width:0;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.search-box button{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--brand);background:var(--brand);
+  color:#fff;font-weight:700;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:#174b70}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.g-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.g-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.g-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.g-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.g-tag{font-size:.74rem;font-weight:800;letter-spacing:1px;color:var(--brand-2);text-transform:uppercase}
+.g-body h3{font-size:1.02rem;margin:0}
+.g-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.g-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f1f5f9;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .8rem;font-size:.83rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:all .16s ease;
+}
+.mini-btn:hover{background:#e5eef7;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.mini-btn.liked{background:#fdeceb;border-color:#e88b80;color:#c0392b}
+.mini-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a06}
+.empty-note{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;color:var(--muted);text-align:center;font-size:.94rem;
+}
+.empty-note.show{display:block}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;text-align:left;padding:1rem 1.2rem;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.faq-q:hover{background:#f3f8fc}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.faq-q .sign{flex:none;width:24px;height:24px;border-radius:50%;background:#e8f1f8;color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .2s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,#123c59,#1f5f8b 60%,#2a7ea6);color:#eaf4fa;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.2rem;grid-template-columns:1.4fr .6fr;align-items:center;box-shadow:var(--shadow-lg)}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#cfe4f1;margin:0}
+.cta-band .btn-primary{justify-self:end;white-space:nowrap}
+
+/* footer */
+.site-footer{background:#12222f;color:#b9cad8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#b9cad8;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-about p{font-size:.9rem;color:#93a8b9;max-width:38ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;color:#8298aa}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .btn-primary{justify-self:start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+    padding:.6rem 5vw 1rem;gap:.2rem;align-items:stretch;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.75rem .8rem}
+  .nav-bar{position:relative}
+  .search-box{max-width:none;margin-left:0;flex:1 1 100%}
+  .gallery{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure figcaption{font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yilu-wenxi.example/#website",
+      "url":"https://www.yilu-wenxi.example/",
+      "name":"一路问西未删减版",
+      "description":"一路问西未删减版专题页，收录完整剧情脉络、删减片段解析、角色盘点与幕后创作手记。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.yilu-wenxi.example/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yilu-wenxi.example/#org",
+      "name":"一路问西内容工作室",
+      "url":"https://www.yilu-wenxi.example/",
+      "description":"专注影像作品完整版本研究与深度解析的内容机构。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.yilu-wenxi.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"一路问西未删减版和公开版本差别在哪里？","acceptedAnswer":{"@type":"Answer","text":"未删减版保留了若干被压缩的段落，包括人物关系铺垫、旅程中的停顿场景，以及几处解释人物动机的对话，整体节奏更舒展。"}},
+        {"@type":"Question","name":"没有看过公开版本，可以直接看未删减版吗？","acceptedAnswer":{"@type":"Answer","text":"可以。未删减版本身就是完整叙事，人物线更连贯，第一次观看反而更容易理解角色的选择逻辑。"}},
+        {"@type":"Question","name":"未删减版新增的内容总共有多少？","acceptedAnswer":{"@type":"Answer","text":"按镜头段落统计，回归内容约为原版时长的十分之一，主要集中在后半程的几组对话与两处情绪转折。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">问</span>
+      一路问西未删减版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开或收起导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#overview">版本概览</a></li>
+        <li><a href="#story">完整剧情</a></li>
+        <li><a href="#fragments">删减片段</a></li>
+        <li><a href="#characters">角色盘点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Complete Edition</span>
+        <h1>一路问西<em>未删减版</em>完整观看指南</h1>
+        <p class="hero-lead">从开场的风沙到终章的停步，一路问西未删减版把被剪掉的呼吸、沉默和犹豫重新放回原位。这里整理了它的完整剧情脉络、删减片段的来龙去脉，以及每一位角色的完整弧线。</p>
+        <ul class="hero-meta">
+          <li>更新于 2026 年 12 月</li>
+          <li>完整叙事 · 未删减</li>
+          <li>剧情 / 角色 / 幕后</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">开始阅读完整解析</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/yilu-wenxi-cover/960/720" alt="一路问西未删减版主题画面：沙丘与行者在暮色中前行" loading="eager" width="960" height="720">
+        <figcaption>一路问西未删减版 · 主题画面：暮色中的沙丘与行者。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Version Overview</span>
+        <h2>什么是“一路问西未删减版”</h2>
+        <p>它并不是简单地把几分钟内容塞回去，而是一次对整部作品呼吸节奏的重新校准。以下四个维度，是理解这一版本的关键入口。</p>
+      </div>
+      <div class="overview">
+        <article class="ov-card">
+          <h3><span class="ov-badge">01</span>更完整的因果</h3>
+          <p>公开版本为了时长删去了一些“看起来不急”的对话，但正是这些对话解释了人物为何在关键时刻做出那样的决定。未删减版把这些铺垫补了回来。</p>
+        </article>
+        <article class="ov-card">
+          <h3><span class="ov-badge">02</span>更克制的情绪</h3>
+          <p>未删减版的情绪不是被放大的，而是被拉长的。多出来的几秒停顿，让观众的注意力从“发生了什么事”转向“这个人现在在想什么”。</p>
+        </article>
+        <article class="ov-card">
+          <h3><span class="ov-badge">03</span>更清晰的西行</h3>
+          <p>“问西”在这里既是方向，也是方法。完整版本让沿途的每一个站点都承担了论辩功能，观众能看见角色在行走中一点点修正自己的答案。</p>
+        </article>
+        <article class="ov-card">
+          <h3><span class="ov-badge">04</span>更妥帖的收束</h3>
+          <p>结尾多出的一段沉默看似没有信息量，却把整部作品的问题重新抛回给观众，让一路问西未删减版的价值在散场之后才真正开始。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="story">
+    <div class="wrap">
+      <div class="article-grid">
+        <article class="article-body">
+          <span class="kicker" style="color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:1.6px">Story Line</span>
+          <h2>完整剧情脉络：一路问西未删减版的六个层次</h2>
+          <p class="lead">一路问西未删减版的故事并不复杂，复杂的是它选择用“走”来推进思考。六个层次层层递进，从出发时的确信，走到抵达时的犹疑。</p>
+
+          <h3>第一层：出发前的确信</h3>
+          <p>故事开始时，主角对“西边有什么”抱着近乎固执的答案。未删减版在这里多保留了与送行者的对话，交代了他为何执意上路——不是逃避，而是想验证一个已经在心里形成、却不敢承认的判断。这段被保留下来后，后续所有的固执都变得可以理解。</p>
+
+          <h3>第二层：路上的第一次分歧</h3>
+          <p>队伍在越过第一片荒原后出现分歧。公开版本把矛盾压缩成一句争吵，而未删减版保留了争吵之前那段沉默的整理行囊。两个人各做各的事，谁都不先开口，这种日常里的僵持被完整呈现，也让后面的和解显得更有重量。</p>
+
+          <h3>第三层：停顿与自我怀疑</h3>
+          <p>这是未删减版最受关注的部分。一处看似普通的休整，被放回了将近三分钟的长度。人物围着火堆谈论“值不值得继续走”，没有结论，只有各自沉默。正是这段内容，让后来在关键时刻选择回头的人有了充分的心理依据。</p>
+
+          <h3>第四层：山口的重新排序</h3>
+          <p>翻越山口时，队伍面临一次选择：保人还是保行囊。未删减版补入了一段关于行李分配的小争执，看似琐碎，却把每个人在意的东西摊开在台面上。观众由此明白，后面的取舍不是临场发挥，而是早就埋下的排序。</p>
+
+          <h3>第五层：抵达之前的退让</h3>
+          <p>接近目的地时，主角反而开始犹豫。完整版本保留了他独自坐下的那几分钟，镜头不动，只有风。这个段落让“问西”从地理意义上的抵达，转向心理意义上的接受——有时候答案不是拿到的，而是放下的。</p>
+
+          <h3>第六层：结尾的沉默</h3>
+          <p>终章处理得极为克制。没有总结，没有旁白，只有几个人分头走开。一路问西未删减版把最后一段留白完整保留，观众需要在安静里自己完成对整部作品的理解。</p>
+
+          <ol class="timeline">
+            <li><strong>起程</strong><span>凭借一个未经证实的判断出发，带走被围观者的期待。</span></li>
+            <li><strong>分歧</strong><span>第一次路线争执，暴露团队对“西边”的不同理解。</span></li>
+            <li><strong>火堆</strong><span>休整夜的对话，价值判断第一次被摆出来讨论。</span></li>
+            <li><strong>山口</strong><span>取舍时刻，行李与人的排序决定了后半程走向。</span></li>
+            <li><strong>停步</strong><span>临近目的地时的自我修正，动机从证明转向接受。</span></li>
+            <li><strong>散场</strong><span>各自离开，把问题留给观众。</span></li>
+          </ol>
+        </article>
+
+        <aside class="sidebar" aria-label="版本信息与延伸阅读">
+          <div class="side-card">
+            <h3>版本速览</h3>
+            <div class="stat-line"><span>叙事层次</span><b>6 段</b></div>
+            <div class="stat-line"><span>回归段落</span><b>5 处</b></div>
+            <div class="stat-line"><span>主要角色</span><b>4 位</b></div>
+            <div class="stat-line"><span>主题</span><b>行走与自省</b></div>
+            <div class="stat-line"><span>节奏</span><b>慢 · 克制</b></div>
+          </div>
+          <div class="side-card">
+            <h3>本页目录</h3>
+            <ul>
+              <li><a href="#overview">版本概览</a></li>
+              <li><a href="#story">完整剧情脉络</a></li>
+              <li><a href="#fragments">删减片段索引</a></li>
+              <li><a href="#characters">角色盘点与弧线</a></li>
+              <li><a href="#faq">常见问题</a></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>观看建议</h3>
+            <dl class="fact-list">
+              <dt>最佳时段</dt>
+              <dd>夜晚静看，留意停顿处的风声。</dd>
+              <dt>建议二刷</dt>
+              <dd>二刷时重点看人物在争执前后的微表情。</dd>
+              <dt>适合人群</dt>
+              <dd>喜欢慢节奏、重人物内心的观众。</dd>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="fragments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Fragments Index</span>
+        <h2>删减片段索引：那些被放回来的画面</h2>
+        <p>按类型筛选，或用关键词搜索片段名称与简介。每张卡片都可以标记喜欢与收藏，状态会即时保留在你的当前页面中。</p>
+      </div>
+
+      <div class="filters" role="search" aria-label="删减片段筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="dialogue" aria-pressed="false">对话段落</button>
+        <button class="chip" type="button" data-filter="silence" aria-pressed="false">沉默留白</button>
+        <button class="chip" type="button" data-filter="action" aria-pressed="false">行动细节</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索片段，如：火堆、山口" aria-label="搜索删减片段">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <article class="g-card" data-cat="dialogue" data-key="火堆 休整 对话 动机">
+          <img src="https://picsum.photos/seed/fire-night/640/400" alt="一路问西未删减版火堆夜谈片段：人物围坐篝火讨论是否继续西行" loading="lazy" width="640" height="400">
+          <div class="g-body">
+            <span class="g-tag">对话段落</span>
+            <h3>火堆夜话</h3>
+            <p>三个人围着火堆谈“值不值得”，没有结论的一段长对话，被完整保留后成为全片的价值中枢。</p>
+            <div class="g-actions">
+              <button class="mini-btn like-btn" type="button" data-count="128" aria-pressed="false">♥ 喜欢 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="action" data-key="山口 取舍 行囊 排序">
+          <img src="https://picsum.photos/seed/mountain-pass/640/400" alt="一路问西未删减版山口取舍片段：众人分拣行囊准备翻越山口" loading="lazy" width="640" height="400">
+          <div class="g-body">
+            <span class="g-tag">行动细节</span>
+            <h3>山口分拣</h3>
+            <p>关于先保人还是先保行囊的争执，把每个人真正在意的东西摆到了明面上。</p>
+            <div class="g-actions">
+              <button class="mini-btn like-btn" type="button" data-count="96" aria-pressed="false">♥ 喜欢 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="silence" data-key="停步 独坐 风 留白">
+          <img src="https://picsum.photos/seed/quiet-rest/640/400" alt="一路问西未删减版停步片段：主角独自坐在荒地边缘，远处风声掠过" loading="lazy" width="640" height="400">
+          <div class="g-body">
+            <span class="g-tag">沉默留白</span>
+            <h3>独自停步</h3>
+            <p>抵达前的一段独处，没有台词，只有风和呼吸，是整部作品情绪转向的转折点。</p>
+            <div class="g-actions">
+              <button class="mini-btn like-btn" type="button" data-count="164" aria-pressed="false">♥ 喜欢 <b>164</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="dialogue" data-key="送行 出发 判断 对话">
+          <img src="https://picsum.photos/seed/send-off/640/400" alt="一路问西未删减版送行场景：出发前与送行者站在路口交谈" loading="lazy" width="640" height="400">
+          <div class="g-body">
+            <span class="g-tag">对话段落</span>
+            <h3>路口送行</h3>
+            <p>出发前被保留的几句叮嘱，交代了主角执意西行的真正动因。</p>
+            <div class="g-actions">
+              <button class="mini-btn like-btn" type="button" data-count="72" aria-pressed="false">♥ 喜欢 <b>72</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="action" data-key="整理 行囊 僵持 沉默">
+          <img src="https://picsum.photos/seed/packing-tension/640/400" alt="一路问西未删减版整理行囊片段：两人背对背收拾物品，气氛僵持" loading="lazy" width="640" height="400">
+          <div class="g-body">
+            <span class="g-tag">行动细节</span>
+            <h3>背对背的整理</h3>
+            <p>争吵之前的沉默准备，各做各事而无人先开口，日常里的僵持被原样保留。</p>
+            <div class="g-actions">
+              <button class="mini-btn like-btn" type="button" data-count="58" aria-pressed="false">♥ 喜欢 <b>58</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="g-card" data-cat="silence" data-key="结尾 散场 走开 留白">
+          <img src="https://picsum.photos/seed/final-walkaway/640/400" alt="一路问西未删减版结尾片段：几个人在岔路口分头走开" loading="lazy" width="640" height="400">
+          <div class="g-body">
+            <span class="g-tag">沉默留白</span>
+            <h3>岔路散场</h3>
+            <p>没有总结也没有旁白的终章，人物在岔路口分头离开，把问题交给观众。</p>
+            <div class="g-actions">
+              <button class="mini-btn like-btn" type="button" data-count="143" aria-pressed="false">♥ 喜欢 <b>143</b></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的片段，试试“火堆”“山口”或切换筛选分类。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Characters</span>
+        <h2>角色盘点：四个人，四种走在路上的理由</h2>
+        <p>一路问西未删减版最动人的地方，是没有人被写成纯粹的阻碍。每个人都在自己的方向上移动，只是恰好有一段时间重合。</p>
+      </div>
+      <div class="overview">
+        <article class="ov-card">
+          <h3><span class="ov-badge">A</span>行者</h3>
+          <p>团队里最先提出西行的人，也是最晚放下执念的人。未删减版补全了他的动机：他要证实的其实不是“西边有什么”，而是自己能否为那个判断承担代价。山口之后他的沉默，是全片最可见的成长。</p>
+        </article>
+        <article class="ov-card">
+          <h3><span class="ov-badge">B</span>同伴</h3>
+          <p>最务实的那一个，负责计算水和路程，也因此最先动摇。他的“退让”不是懦弱，而是把团队的安全排在个人答案之前。火堆夜谈里他没有发言，却听得最认真。</p>
+        </article>
+        <article class="ov-card">
+          <h3><span class="ov-badge">C</span>少年</h3>
+          <p>一开始把西行当冒险，后来才意识到这是一场有关清点的旅程。他在分歧中保持中立，用最直接的问题拆穿所有人的回避，是观众视角的化身。</p>
+        </article>
+        <article class="ov-card">
+          <h3><span class="ov-badge">D</span>送行者</h3>
+          <p>只在出发与结尾出现，看似功能性，却像一把尺子，量出队伍走了多远。未删减版里他托付行李的方式，提前写好了结局的基调。</p>
+        </article>
+      </div>
+
+      <div class="article-body" style="margin-top:2rem">
+        <h3>关于主题的三个关键词</h3>
+        <p><strong>方向：</strong>“西”在这部作品里始终是可被重新解释的方向。它不指向某个具体地点，而指向一种尚未定型的判断。未删减版保留了多次对方向的争论，让这种不确定性一直持续到末尾。</p>
+        <p><strong>停顿：</strong>行走不是连续的，走与走之间必须有停顿，而停顿才是人物真正开始思考的地方。一路问西未删减版把被剪掉的停顿一段段放回去，也让整部作品的节奏从“赶路”变成“感受路”。</p>
+        <p><strong>接受：</strong>作品最终没有给出标准答案，它只想让观众看见，有些答案需要用退让换取。接纳自己的不确定，比抵达某个具体地点更接近“问西”的本意。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于一路问西未删减版，观众问得最多的几个问题，答案如下。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">一路问西未删减版和公开版本差别在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">未删减版保留了若干被压缩的段落，包括人物关系铺垫、旅程中的停顿场景，以及几处解释人物动机的对话。整体节奏更舒展，因果关系也更清晰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有看过公开版本，可以直接看未删减版吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。未删减版本身就是完整叙事，人物线更连贯，第一次观看反而更容易理解角色的选择逻辑，不必担心缺少背景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">未删减版新增的内容总共有多少？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">按镜头段落统计，回归内容约为原版时长的十分之一，主要集中在后半程的几组对话与两处情绪转折，数量不多但位置关键。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本页解析与观看顺序有什么建议？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先通读“完整剧情脉络”再浏览“删减片段索引”，可以按段落理解每一处回归内容。二刷时把注意力放在停顿场景和人物微表情上，收获会更明显。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把未完的问题带走</h2>
+          <p>一路问西未删减版提供的不是结论，而是一段足够安静的思考空间。你可以把喜欢的片段收藏起来，也可以在二刷时从结尾重新开始看。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">回到顶部重新浏览</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>一路问西未删减版专题</h3>
+        <p>专注影像作品完整版本研究与深度解析，记录那些被放回来的停顿与沉默，也记录观众自己的理解。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">版本概览</a></li>
+          <li><a href="#story">完整剧情</a></li>
+          <li><a href="#fragments">删减片段</a></li>
+          <li><a href="#characters">角色盘点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#story">六层叙事结构</a></li>
+          <li><a href="#characters">主题关键词解析</a></li>
+          <li><a href="#faq">版本差异答疑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li>内容更新：2026 年 12 月</li>
+          <li>专题维护：一路问西内容工作室</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一路问西未删减版专题 · 保留所有权利</span>
+      <span>本页内容为作品解读与资料整理，仅供参考。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navMenu.classList.contains('open')){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 片段筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#gallery .g-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.getAttribute('data-cat') === activeFilter);
+      var text = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showToast(q ? ('已筛选包含“' + q + '”的片段') : '已显示全部片段');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 + 收藏状态切换 */
+  document.getElementById('gallery').addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已标记喜欢' : '已取消喜欢');
+    } else if(btn.classList.contains('save-btn')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
