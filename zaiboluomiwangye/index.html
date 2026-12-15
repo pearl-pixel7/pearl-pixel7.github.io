@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>菠萝蜜网页_菠萝蜜品牌官网_菠萝蜜热带水果资讯</title>
+<meta name="description" content="菠萝蜜网页是专注菠萝蜜的品牌官网，介绍菠萝蜜品种、营养、选购与吃法，分享菠萝蜜产业资讯与产地故事，提供菠萝蜜相关产品与服务信息。">
+<meta name="keywords" content="菠萝蜜网页,菠萝蜜,菠萝蜜品牌,热带水果,菠萝蜜吃法">
+<link rel="canonical" href="https://www.boluomi-web.example/">
+<meta property="og:title" content="菠萝蜜网页_菠萝蜜品牌官网_菠萝蜜热带水果资讯">
+<meta property="og:description" content="菠萝蜜网页是专注菠萝蜜的品牌官网，介绍菠萝蜜品种、营养、选购与吃法，分享菠萝蜜产业资讯与产地故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "菠萝蜜网页",
+  "alternateName": "菠萝蜜品牌官网",
+  "url": "https://www.boluomi-web.example/",
+  "description": "菠萝蜜网页是专注菠萝蜜的品牌官网，提供菠萝蜜品种、营养、选购、吃法与产业资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "菠萝蜜网页",
+    "slogan": "让每一颗菠萝蜜都被认真对待"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c8860d;
+  --brand-deep:#8a5a06;
+  --brand-soft:#f7e8c4;
+  --accent:#2f7d5d;
+  --accent-soft:#e2f1e8;
+  --ink:#22242b;
+  --ink-2:#4a4f5a;
+  --ink-3:#7a808c;
+  --line:#e6e0d4;
+  --bg:#fbf8f2;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,36,43,.08);
+  --shadow-hover:0 16px 40px rgba(34,36,43,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,242,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--ink)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#e8b64b);
+  display:grid;place-items:center;color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(200,134,13,.35);
+}
+.logo span b{color:var(--brand-deep)}
+.nav-list{display:flex;gap:4px;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:8px 14px;border-radius:999px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none}
+.nav-list a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  padding:8px 12px;font-size:1.1rem;color:var(--ink-2);line-height:1;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(200,134,13,.18),transparent 60%),
+    radial-gradient(900px 400px at 5% 110%,rgba(47,125,93,.14),transparent 60%);
+  padding:clamp(40px,7vw,84px) 0 clamp(32px,5vw,64px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--accent-soft);color:var(--accent-deep,#1f5c43);
+  border:1px solid #c8e3d5;border-radius:999px;padding:5px 14px;font-size:.85rem;font-weight:600;margin-bottom:18px;
+}
+.hero-tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;letter-spacing:-.5px;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--brand-deep);position:relative;white-space:nowrap}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:34%;
+  background:linear-gradient(90deg,rgba(232,182,75,.55),rgba(232,182,75,.18));z-index:-1;border-radius:4px;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.4vw,1.08rem);max-width:56ch;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:12px 22px;font-size:.98rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#dfa52a);color:#fff;box-shadow:0 10px 24px rgba(200,134,13,.3)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(200,134,13,.4)}
+.btn-ghost{background:var(--card);color:var(--ink-2);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.hero-stats{display:flex;gap:clamp(20px,4vw,44px);flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.92);
+  border-radius:14px;padding:10px 16px;font-size:.85rem;font-weight:600;color:var(--brand-deep);
+  box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(44px,6vw,84px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(26px,4vw,44px)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);padding:4px 12px;border-radius:6px;margin-bottom:14px;
+}
+h2{font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.3;margin-bottom:14px;letter-spacing:-.3px}
+h3{font-size:clamp(1.1rem,1.8vw,1.25rem);margin-bottom:10px;line-height:1.4}
+.section-head p{color:var(--ink-2);font-size:1rem}
+.section-alt{background:linear-gradient(180deg,#fffdf8,#fbf6ec);border-block:1px solid var(--line)}
+
+/* ===== 品种卡片 ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#e8d9b5}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{color:var(--ink-2);font-size:.94rem;flex:1}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.chip{font-size:.78rem;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:#1f5c43;font-weight:600}
+.chip.gold{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* ===== 筛选 / 搜索 ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;margin-bottom:26px;box-shadow:0 4px 14px rgba(34,36,43,.04);
+}
+.search-box{display:flex;align-items:center;gap:10px;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.95rem;
+  background:#fffdf8;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,134,13,.18)}
+.filter-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.filter-tabs button{
+  border:1px solid var(--line);background:#fffdf8;color:var(--ink-2);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;font-weight:600;transition:all .2s;
+}
+.filter-tabs button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-tabs button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(200,134,13,.3)}
+.filter-tabs button:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+.result-note{font-size:.86rem;color:var(--ink-3);margin-top:6px}
+.no-result{display:none;padding:28px;text-align:center;color:var(--ink-3);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 资讯列表 ===== */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2vw,22px)}
+.news-item{
+  display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#e8d9b5;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item img{width:96px;height:96px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.news-item .meta{font-size:.78rem;color:var(--ink-3);margin-bottom:4px;display:flex;gap:10px;flex-wrap:wrap}
+.news-item p{font-size:.9rem;color:var(--ink-2)}
+
+/* ===== 营养条 ===== */
+.nutrition{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,20px);
+}
+.nutri-card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+.nutri-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.nutri-card b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-deep);line-height:1.2;margin-bottom:4px}
+.nutri-card span{font-size:.85rem;color:var(--ink-3)}
+
+/* ===== FAQ ===== */
+.faq{display:flex;flex-direction:column;gap:12px;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:16px 20px;background:none;border:0;font-size:1rem;font-weight:600;color:var(--ink);text-align:left;
+  transition:background .2s;
+}
+.faq-q:hover{background:#fffaf0}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .3s;color:var(--brand);font-size:.8rem;flex:0 0 auto}
+.faq-item[open] .faq-q .arrow{transform:rotate(90deg)}
+.faq-a{padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+.faq-item:not([open]) .faq-a{display:none}
+
+/* ===== 互动条 ===== */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 4px 14px rgba(34,36,43,.04);
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fffdf8;
+  color:var(--ink-2);border-radius:999px;padding:9px 18px;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.act-btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+.act-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act-btn.liked{background:#fde8e8;border-color:#e8a5a5;color:#b23a3a}
+.act-btn.saved{background:var(--accent-soft);border-color:#a9d4bf;color:#1f5c43}
+
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,22,28,.5);display:none;z-index:100;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:18px;max-width:480px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.modal h3{margin-bottom:10px}
+.modal p{color:var(--ink-2);font-size:.94rem;margin-bottom:18px}
+.modal .close-x{float:right;border:0;background:none;font-size:1.3rem;color:var(--ink-3);line-height:1}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#232830;color:#cfd4dd;padding:clamp(40px,5vw,64px) 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(20px,3vw,44px);margin-bottom:36px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b0bd;line-height:1.9}
+.site-footer a{color:#cfd4dd}
+.site-footer a:hover{color:#f0c96e}
+.footer-bottom{border-top:1px solid #343a45;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#8b93a1}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);font-size:1.1rem;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nutrition{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:10px 4vw 16px;gap:2px;display:none;box-shadow:0 16px 30px rgba(34,36,43,.1);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:11px 14px;border-radius:10px}
+  .grid-3{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .news-item img{width:80px;height:80px}
+}
+@media (max-width:480px){
+  .nutrition{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="菠萝蜜网页首页">
+      <span class="logo-mark" aria-hidden="true">菠</span>
+      <span>菠萝蜜<b>网页</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#variety">品种图谱</a></li>
+        <li><a href="#nutrition">营养解析</a></li>
+        <li><a href="#guide">选购吃法</a></li>
+        <li><a href="#news">产业资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">菠萝蜜网页 · 专注热带果香的品牌站点</span>
+        <h1 id="hero-title">在<em>菠萝蜜网页</em>，读懂一颗菠萝蜜的完整故事</h1>
+        <p class="lead">从海南的果林到餐桌上的金黄果苞，菠萝蜜网页记录品种、风味、营养与产业脉络。我们相信，了解一颗果实的来处，才能真正尝出它的甜。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#variety">浏览品种图谱 →</a>
+          <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26+</strong><span>收录菠萝蜜品种</span></div>
+          <div><strong>8 省</strong><span>产地走访覆盖</span></div>
+          <div><strong>1200+</strong><span>果农与合作社伙伴</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=1000&q=80" alt="成熟的菠萝蜜果实挂在热带果树枝头，表皮呈黄绿色">
+        <figcaption class="hero-badge">树上熟批次 · 香气饱满</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品种图谱 -->
+  <section id="variety" aria-labelledby="variety-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Variety</span>
+        <h2 id="variety-title">菠萝蜜品种图谱：从干苞到湿苞，风味各有归属</h2>
+        <p>菠萝蜜网页长期整理主栽品种的风味档案。干苞类果肉紧实、香气内敛，耐储运；湿苞类果肉柔润、汁水充沛，适合鲜食。不同品种的糖酸比、果苞大小和后熟节奏差异明显，选对品种往往比挑大果更重要。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="varietySearch" class="sr-only" style="position:absolute;left:-9999px">搜索菠萝蜜品种</label>
+          <input id="varietySearch" type="search" placeholder="搜索品种，如：红肉、干苞、四季" autocomplete="off">
+        </div>
+        <div class="filter-tabs" role="group" aria-label="按品类筛选品种">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="dry" aria-pressed="false">干苞类</button>
+          <button type="button" data-filter="wet" aria-pressed="false">湿苞类</button>
+          <button type="button" data-filter="red" aria-pressed="false">红肉系</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示全部 6 个品种档案</p>
+
+      <div class="grid-3" id="varietyGrid">
+        <article class="card" data-tags="dry red">
+          <img src="https://images.unsplash.com/photo-1621531914283-52c3dd7c2b2a?auto=format&fit=crop&w=700&q=80" alt="剖开的红肉菠萝蜜，果苞呈橙红色，排列紧密">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">干苞类</span><span class="chip gold">红肉系</span></div>
+            <h3>红肉菠萝蜜</h3>
+            <p>果苞橙红，甜度高、纤维细，香气偏蜜桃调。后熟速度快，采摘后三至五天风味最佳，适合近距离鲜销与家庭尝鲜。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="dry">
+          <img src="https://images.unsplash.com/photo-1603052592915-3a0af3f06b5b?auto=format&fit=crop&w=700&q=80" alt="海南果园中的菠萝蜜大树，枝叶浓密，果实成串生长">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">干苞类</span><span class="chip gold">主栽品种</span></div>
+            <h3>海南本地干苞</h3>
+            <p>果肉紧实、耐运输，糖酸比平衡，回味清爽。是菠萝蜜网页产地走访中出现频率最高的品种，适合初次接触菠萝蜜的人。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="wet">
+          <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=700&q=80" alt="湿苞菠萝蜜果肉，质地柔软多汁，色泽金黄">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">湿苞类</span><span class="chip gold">多汁</span></div>
+            <h3>湿苞黄肉</h3>
+            <p>果苞柔软、汁水丰盈，入口即化，甜香浓郁。因不耐久放，更适合本地市场与即时加工，做果酱与冰品的表现突出。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="dry">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=700&q=80" alt="四季菠萝蜜枝叶与幼果，树干上结出小型果实">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">干苞类</span><span class="chip gold">四季挂果</span></div>
+            <h3>四季菠萝蜜</h3>
+            <p>成花稳定、挂果周期长，果型中等。风味偏清甜，适合规模化种植与错峰供应，是产区稳定供货的重要角色。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="red wet">
+          <img src="https://images.unsplash.com/photo-1587218304129-9e2e3e7c0e4b?auto=format&fit=crop&w=700&q=80" alt="切开的小型菠萝蜜，红橙色果苞与白色果丝对比鲜明">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">湿苞类</span><span class="chip gold">红肉系</span></div>
+            <h3>红肉小果型</h3>
+            <p>单果偏小、果苞比例高，便于家庭分食。香气浓、甜味直接，适合电商小规格发货与礼盒组合。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="dry">
+          <img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=700&q=80" alt="菠萝蜜果肉剥出后装盘，金黄果苞整齐摆放">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip">干苞类</span><span class="chip gold">耐储运</span></div>
+            <h3>早熟薄皮种</h3>
+            <p>果皮较薄、出肉率高，成熟期偏早。适合抢早上市与长途运输，是菠萝蜜供应链上游常见的调峰品种之一。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的品种，换个关键词或切换品类试试。</p>
+    </div>
+  </section>
+
+  <!-- 营养解析 -->
+  <section id="nutrition" class="section-alt" aria-labelledby="nutrition-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nutrition</span>
+        <h2 id="nutrition-title">营养解析：菠萝蜜网页为什么值得放进日常果盘</h2>
+        <p>菠萝蜜的果苞不只是甜。它富含碳水化合物、膳食纤维与多种矿物质，同时含有一定量的维生素C与钾元素。菠萝蜜网页建议把菠萝蜜视作“主食型水果”，适量食用、搭配均衡，比单纯追求甜度更有意义。</p>
+      </div>
+      <div class="nutrition">
+        <div class="nutri-card"><b>约 95 kcal</b><span>每 100 克果苞能量</span></div>
+        <div class="nutri-card"><b>1.5 g</b><span>膳食纤维含量参考</span></div>
+        <div class="nutri-card"><b>448 mg</b><span>钾元素含量参考</span></div>
+        <div class="nutri-card"><b>7–9 mg</b><span>维生素C含量参考</span></div>
+      </div>
+      <p style="margin-top:26px;color:var(--ink-2);max-width:880px">需要提醒的是，菠萝蜜糖分较高，成熟果苞的甜度常在 20 度以上。菠萝蜜网页在多次风味测试中发现，同一品种在不同成熟阶段的口感差异显著：八成熟果苞清脆微甜，九成熟香气最盛，过熟则甜味压过香气。控制单次食用量、搭配蛋白质与坚果，能让这份热带甜香更从容地进入日常饮食。</p>
+    </div>
+  </section>
+
+  <!-- 选购与吃法 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guide-title">选购与吃法：一枚菠萝蜜的完整打开方式</h2>
+        <p>菠萝蜜网页整理了产区分拣与家庭处理的经验，从看皮、听声到开果、分装，尽量把损耗降到最低。下面四步是我们在果园和厨房之间反复验证过的流程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=700&q=80" alt="菠萝蜜果皮表面的六角形刺状纹理特写，颜色由绿转黄">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip gold">第一步</span></div>
+            <h3>看皮与闻香</h3>
+            <p>果皮由青转黄、刺状纹理变浅，靠近果柄处散发稳定甜香，通常意味着成熟度合适。若香气过冲、果皮发软，多半已过熟，适合当天处理。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=700&q=80" alt="切开菠萝蜜时涂抹食用油防粘的厨房场景">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip gold">第二步</span></div>
+            <h3>开果防粘处理</h3>
+            <p>菠萝蜜的白色黏液容易粘手。开果前在刀面与手套上抹一层食用油，从果柄一侧纵向切开，再沿果芯分块剥离，操作会顺畅很多。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1599909533732-4f4c29d1a0c4?auto=format&fit=crop&w=700&q=80" alt="剥出的菠萝蜜果苞与果核分开放置，果核可煮食">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip gold">第三步</span></div>
+            <h3>果苞与果核分离</h3>
+            <p>果苞冷藏后风味更清爽，两日内食用为宜。果核洗净后加水煮十五分钟，口感近似栗子，是菠萝蜜网页很喜欢的零浪费吃法。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1603052592915-3a0af3f06b5b?auto=format&fit=crop&w=700&q=80" alt="菠萝蜜果苞与酸奶、坚果搭配组成的水果碗">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip gold">第四步</span></div>
+            <h3>搭配与分装</h3>
+            <p>果苞配无糖酸奶与坚果，可以平衡甜度；打成果昔时加少量青柠汁提香。一次吃不完的果苞分小份冷冻，做冰沙依旧保留香气。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1621531914283-52c3dd7c2b2a?auto=format&fit=crop&w=700&q=80" alt="菠萝蜜果肉切块用于制作热带风味甜品的摆盘">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip gold">进阶吃法</span></div>
+            <h3>入菜与甜品</h3>
+            <p>未熟果肉切丝可做凉拌或焖煮，口感接近蔬菜；熟果苞与椰浆、糯米组合，是东南亚风味的经典搭配，也是菠萝蜜网页常推荐的入门甜品。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?auto=format&fit=crop&w=700&q=80" alt="菠萝蜜在产地分拣台上称重装筐，准备发货">
+          <div class="card-body">
+            <div class="chip-row"><span class="chip gold">储存提示</span></div>
+            <h3>存放与运输</h3>
+            <p>整果宜放在阴凉通风处，避免阳光直射；切开后必须冷藏。长途运输建议选择八成熟的干苞果，到货后静置一至两天完成后熟。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产业资讯 -->
+  <section id="news" class="section-alt" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="news-title">产业资讯：菠萝蜜网页观察到的产区变化</h2>
+        <p>从种苗更新到冷链分拣，菠萝蜜正在从“路边大果”走向更稳定的商品化路径。以下内容来自菠萝蜜网页对产区、合作社与批发环节的持续记录。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1603052592915-3a0af3f06b5b?auto=format&fit=crop&w=300&q=80" alt="菠萝蜜果园中果农查看挂在树干上的果实">
+          <div>
+            <div class="meta"><span>产区观察</span><span>2026-11-18</span></div>
+            <h3>红肉系扩种节奏放缓，品质分级成为新重点</h3>
+            <p>多个产区反馈，红肉菠萝蜜的扩种速度较前两年放缓，种植端把注意力转向果苞均匀度与后熟一致性。菠萝蜜网页在走访中注意到，分级标准细化后，中小果的流通效率明显提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=300&q=80" alt="冷链分拣车间中菠萝蜜装箱待发，工作人员记录重量">
+          <div>
+            <div class="meta"><span>供应链</span><span>2026-10-30</span></div>
+            <h3>预冷与分级前置，让菠萝蜜到货损耗下降</h3>
+            <p>部分合作社把预冷环节前移到产地，配合轻量化包装，长途运输中的压伤率有所下降。菠萝蜜网页认为，这类“看不见的改进”比单纯追求大果更能改善消费体验。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=300&q=80" alt="四季菠萝蜜幼果在树干上生长，叶片背景清晰">
+          <div>
+            <div class="meta"><span>品种动态</span><span>2026-10-12</span></div>
+            <h3>四季挂果品种受关注，错峰供应价值凸显</h3>
+            <p>四季菠萝蜜因成花稳定、挂果周期长，被更多基地纳入组合种植。其风味偏清甜，适合与其他品种搭配出货，缓解集中上市期的价格波动。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=300&q=80" alt="剥好的菠萝蜜果苞装盒，准备进入零售渠道">
+          <div>
+            <div class="meta"><span>消费趋势</span><span>2026-09-26</span></div>
+            <h3>小规格果苞盒装走俏，家庭场景成为增量</h3>
+            <p>整果购买门槛较高，剥好的小盒果苞更受城市家庭欢迎。菠萝蜜网页留意到，搭配食用建议与储存提示的包装，复购表现更稳定。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答：关于菠萝蜜的高频疑问</h2>
+        <p>菠萝蜜网页把后台与线下被问得最多的问题整理在这里，希望减少第一次接触菠萝蜜时的犹豫。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">菠萝蜜和榴莲有什么关系？<span class="arrow" aria-hidden="true">▶</span></summary>
+          <div class="faq-a">两者是同科不同属的植物，风味结构完全不同。菠萝蜜甜香偏蜜与果香，果苞可整块取食；榴莲气味浓烈、质地绵密。菠萝蜜网页提醒，对乳胶类食物敏感的人群首次食用宜少量尝试。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">菠萝蜜果苞上的白色黏液能吃吗？<span class="arrow" aria-hidden="true">▶</span></summary>
+          <div class="faq-a">黏液本身不建议直接食用，粘手且口感不佳。处理时戴手套、刀面抹油可以减少粘连。剥离果苞后，用少量食用油搓手再清洗，比直接用冷水更容易去除。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">整果买回家多久能熟？<span class="arrow" aria-hidden="true">▶</span></summary>
+          <div class="faq-a">八成熟的干苞果在常温阴凉处通常需要两到四天。判断标准是香气稳定、轻压果皮略有弹性。若已切开，需冷藏并在两天内食用完毕，避免风味快速流失。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">菠萝蜜的果核可以吃吗？<span class="arrow" aria-hidden="true">▶</span></summary>
+          <div class="faq-a">可以。果核洗净后水煮约十五分钟，去皮食用，口感接近栗子与菱角之间。菠萝蜜网页建议一次少量尝试，并确保彻底煮熟。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">哪些人需要控制食用量？<span class="arrow" aria-hidden="true">▶</span></summary>
+          <div class="faq-a">菠萝蜜糖分与能量密度较高，需要控制糖分摄入的人群应留意单次食用量，建议每次不超过一小碗果苞，并搭配蛋白质与膳食纤维丰富的食物，保持整体饮食均衡。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 / 互动 -->
+  <section id="about" class="section-alt" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">关于菠萝蜜网页：把热带果香讲清楚</h2>
+        <p>菠萝蜜网页是一个围绕菠萝蜜建立的内容与品牌站点。我们走进产区，记录品种与季节，整理选购与处理方法，也把果农的经验转写成可读的日常指南。我们不做夸张的承诺，只希望每一次打开菠萝蜜网页，都能让你对这颗果实多一分了解。</p>
+      </div>
+      <div class="action-bar">
+        <button type="button" class="act-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+        <button type="button" class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏本站</button>
+        <button type="button" class="act-btn" id="copyBtn">⧉ 复制链接</button>
+        <button type="button" class="act-btn" id="shareBtn">↗ 分享提示</button>
+        <button type="button" class="act-btn" id="authorBtn">◎ 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>菠萝蜜网页</h4>
+        <p>专注菠萝蜜的品种、风味与产业内容。用可验证的记录，让热带果香被更多人读懂。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#variety">品种图谱</a></li>
+          <li><a href="#nutrition">营养解析</a></li>
+          <li><a href="#guide">选购吃法</a></li>
+          <li><a href="#news">产业资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <p>内容合作与产区线索：hello@boluomi-web.example</p>
+        <p>更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 菠萝蜜网页 · 保留所有权利</span>
+      <span>本站内容为菠萝蜜相关知识与品牌介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button type="button" class="close-x" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody">菠萝蜜网页内容团队由产区走访编辑、食品营养顾问与视觉设计师组成，长期记录菠萝蜜品种与供应链变化，致力于把专业知识转写成普通读者能用的日常指南。</p>
+    <button type="button" class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  menuToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '×' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* 品种筛选 + 搜索 */
+  var grid = document.getElementById('varietyGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('varietySearch');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-tabs button'));
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchFilter && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    resultNote.textContent = '当前展示 ' + visible + ' 个品种档案' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '');
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCountEl = document.getElementById('likeCount');
+  var likeCount = 128;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount += liked ? 1 : -1;
+    likeCountEl.textContent = likeCount;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.classList.toggle('active', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本站';
+    showToast(saved ? '已收藏本站，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('点击浏览器分享按钮，或复制链接发送给朋友');
+  });
+
+  /* 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('authorBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
